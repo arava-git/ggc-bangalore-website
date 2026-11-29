@@ -206,26 +206,26 @@ function hide(){document.getElementById('modal').classList.remove('open');docume
 <div class="quickmodal" id="prayerModal" onclick="if(event.target===this)closeQuick('prayerModal')">
  <div class="quickmodalin"><button class="quickclose" onclick="closeQuick('prayerModal')">×</button>
  <h2>🙏 Prayer Request</h2><p>We would be honoured to stand with you in prayer.</p><p>Email: <a href="mailto:godsglorychurchmedia@gmail.com?subject=Prayer%20Request">godsglorychurchmedia@gmail.com</a></p>
- <form name="prayer-request-popup" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html">
+ <form name="prayer-request-popup" method="POST" action="/api/submit">
  <input type="hidden" name="form-name" value="prayer-request-popup"><p class="bot"><label>Leave blank <input name="bot-field"></label></p>
  <label>Name (optional)<input name="Name" type="text"></label>
  <label>Email or Phone (optional)<input name="Contact" type="text"></label>
  <label>Prayer Request<textarea name="Prayer Request" rows="5" required></textarea></label>
  <label class="inlinecheck"><input name="Keep Private" type="checkbox" value="Yes"> Please keep this request private</label>
- <button class="modalaction submit" type="submit">SEND PRAYER REQUEST</button></form>
+ <p style="font-size:12px">Your submission will be emailed to the church team through our email delivery provider. Please avoid sharing unnecessary sensitive information.</p><button class="modalaction submit" type="submit">SEND PRAYER REQUEST</button></form>
  </div>
 </div>
 
 <div class="quickmodal" id="testimonyModal" onclick="if(event.target===this)closeQuick('testimonyModal')">
  <div class="quickmodalin"><button class="quickclose" onclick="closeQuick('testimonyModal')">×</button>
  <h2>✨ Share Your Testimony</h2><p>Tell us what God has done in your life.</p>
- <form name="testimony-popup" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html">
+ <form name="testimony-popup" method="POST" action="/api/submit">
  <input type="hidden" name="form-name" value="testimony-popup"><p class="bot"><label>Leave blank <input name="bot-field"></label></p>
  <label>Name (optional)<input name="Name" type="text"></label>
  <label>Email or Phone (optional)<input name="Contact" type="text"></label>
  <label>Your Testimony<textarea name="Testimony" rows="5" required></textarea></label>
  <label class="inlinecheck"><input name="Permission to contact about sharing" type="checkbox" value="Yes"> GGC may contact me about sharing this testimony publicly</label>
- <button class="modalaction submit" type="submit">SHARE TESTIMONY</button></form>
+ <p style="font-size:12px">Your submission will be emailed to the church team through our email delivery provider. Please avoid sharing unnecessary sensitive information.</p><button class="modalaction submit" type="submit">SHARE TESTIMONY</button></form>
  </div>
 </div>
 
